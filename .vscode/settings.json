@@ -1,0 +1,14 @@
+{
+
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "editor.unicodeHighlight.nonBasicASCII": false,
+  "editor.unicodeHighlight.invisibleCharacters": false,
+  "editor.unicodeHighlight.includeComments": false,
+  "editor.unicodeHighlight.includeStrings": false,
+
+
+  "editor.unicodeHighlight.allowedLocales": {
+    "uk": true,
+    "ru": true
+  }
+}
